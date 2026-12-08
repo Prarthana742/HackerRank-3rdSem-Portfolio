@@ -1,0 +1,12 @@
+# Compiled executable files
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Temporary output files
+output.txt
+
+# Debug files
+*.out
