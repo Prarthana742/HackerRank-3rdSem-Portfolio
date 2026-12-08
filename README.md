@@ -8,7 +8,7 @@ The problems cover arrays, matrices, strings, basic implementation, and hash map
 
 ## HackerRank Profile
 
-- **HackerRank Profile:** [Add your HackerRank profile link here]
+- **HackerRank Profile:** https://www.hackerrank.com/profile/ugcet2502523
 - **Programming Language:** C++
 
 ## Problems and Solutions
